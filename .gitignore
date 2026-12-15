@@ -1,21 +1,54 @@
+# Local data, generated tables and model artifacts
 /data/
 /results/
-*.rar
+/models/
+/datasets/
+/checkpoints/
+*.csv
+*.parquet
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.h5
+*.safetensors
+*.ckpt
 
+# Archives and media
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.mp4
+*.avi
+*.mov
+
+# Course materials and local drafts
+/Proposal/
+/Preliminary Report/
+*.pdf
+*.doc
+*.docx
+*.pptx
+~$*
+
+# Local environments, credentials and caches
+.env
+.env.*
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.venv/
+.ipynb_checkpoints/
 .idea/
 .vscode/
-
-~$*
 Thumbs.db
 .DS_Store
-
-# Local course handouts and working notes
-/Final-term Project 2026.pdf
-/Proposal/
-/Preliminary Report/Assignment - Preliminary Report Submission.doc
-/Preliminary Report/完成情况.md
-/Preliminary Report/build_report_tmp.py

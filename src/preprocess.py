@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data" / "TESLA_AP3_MODEL3_v1"
 OUT = HERE / "results"
 FLAGS = ["op_lanes_visible", "op_lane_left_visible", "op_lane_right_visible"]

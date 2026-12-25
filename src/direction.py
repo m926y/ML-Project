@@ -1,5 +1,6 @@
 """Train-only grouped selection and a separate evaluation of one frozen model."""
 import argparse
+from retired import existing
 import hashlib
 from io import StringIO
 import json
@@ -129,8 +130,8 @@ def estimators():
 
 
 def evaluate():
-    lock = json.loads((MODELS / "lock.json").read_text())
-    path = MODELS / "random_forest.joblib"
+    lock = json.loads(existing(MODELS / "lock.json").read_text())
+    path = existing(MODELS / "random_forest.joblib")
     assert hashlib.sha256(path.read_bytes()).hexdigest() == lock["sha256"]
     pipeline = joblib.load(path)
     test, _ = dataset("Test")

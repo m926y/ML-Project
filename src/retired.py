@@ -3,7 +3,14 @@ import json
 import joblib
 
 
+def existing(path):
+    """Resolve historical reads without redirecting any new training writes."""
+    archived = path.parent / "archive" / path.name
+    return archived if not path.exists() and archived.is_file() else path
+
+
 def load_control(path):
+    path = existing(path)
     if path.exists():
         return joblib.load(path)
     from generalization import ROOT, train_table

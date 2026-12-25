@@ -52,3 +52,12 @@ __pycache__/
 .vscode/
 Thumbs.db
 .DS_Store
+
+# Camera frames and local inputs
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.tif
+*.tiff
